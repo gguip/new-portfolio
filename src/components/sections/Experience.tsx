@@ -28,7 +28,9 @@ export async function Experience() {
           const description = tExp(`${exp.id}.description`);
           const period = exp.current
             ? `${exp.period} — ${tExp("present")}`
-            : exp.period;
+            : exp.hasLocalizedEnd
+              ? `${exp.period} — ${tExp(`${exp.id}.end`)}`
+              : exp.period;
 
           return (
             <Card key={exp.id}>
