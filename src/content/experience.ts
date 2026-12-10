@@ -6,7 +6,7 @@ export const experiences: ExperienceMeta[] = [
     company: "Goomer",
     url: "https://goomer.com.br/",
     period: "2022",
-    current: true,
+    hasLocalizedEnd: true,
     technologies: ["React", "Next.js", "TypeScript", "Styled Components", "Redux", "Saga", "Axios"],
   },
   {

@@ -41,7 +41,8 @@
     "present": "Present",
     "exp-1": {
       "role": "Frontend Developer",
-      "description": "Working on the development and maintenance of interfaces for the Goomer ecosystem, a digital menu and self-service platform for restaurants. I use React, Next.js, and Styled Components for UI, Redux and Saga for state management, and Axios for API integration — all in TypeScript."
+      "end": "Oct 2026",
+      "description": "Worked on the development and maintenance of interfaces for the Goomer ecosystem, a digital menu and self-service platform for restaurants. Used React, Next.js, and Styled Components for UI, Redux and Saga for state management, and Axios for API integration — all in TypeScript."
     },
     "exp-2": {
       "role": "Development Analyst",

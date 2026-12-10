@@ -5,6 +5,8 @@ export interface ExperienceMeta {
   url?: string;
   period: string;
   current?: boolean;
+  // End date is translated (e.g. "Out 2026"), read from `experience.<id>.end`
+  hasLocalizedEnd?: boolean;
   technologies: string[];
 }
 
