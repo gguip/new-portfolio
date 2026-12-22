@@ -62,6 +62,10 @@
       "title": "TirzeFlow",
       "description": "Diário de tratamento com tirzepatida e de perda de peso, para iOS: aplicação semanal com rodízio de local, peso, medidas, efeitos colaterais e manutenção. Desenvolvi o app, a API e o site."
     },
+    "proj-4": {
+      "title": "AllMyCats",
+      "description": "Site da Catastrophe, uma casa com dezessete gatos resgatados: galeria com a personalidade de cada um, linha do tempo de como a família cresceu e área de apoio à adoção. Em três idiomas."
+    },
     "proj-1": {
       "title": "GoHoot",
       "description": "Plataforma de quizzes interativos em tempo real. Crie quizzes personalizados e jogue com amigos com rankings ao vivo, gamificação e suporte multi-device."

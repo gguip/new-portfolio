@@ -62,6 +62,10 @@
       "title": "TirzeFlow",
       "description": "A treatment diary for tirzepatide and weight loss, on iOS: the weekly shot with site rotation, weight, measurements, side effects and maintenance. I built the app, the API and the website."
     },
+    "proj-4": {
+      "title": "AllMyCats",
+      "description": "Website for Catastrophe, a home with seventeen rescued cats: a gallery with each cat's personality, a timeline of how the family grew and a support area for adoption. In three languages."
+    },
     "proj-1": {
       "title": "GoHoot",
       "description": "Real-time interactive quiz platform. Create personalized quizzes and play with friends featuring live rankings, gamification, and multi-device support."

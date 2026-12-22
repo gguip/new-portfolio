@@ -8,6 +8,12 @@ export const projects: ProjectMeta[] = [
     technologies: ["React Native", "Expo", "NestJS", "PostgreSQL", "Astro"],
   },
   {
+    id: "proj-4",
+    url: "https://allmycats.gguip.dev/",
+    image: "/screenshots/allmycats.png",
+    technologies: ["Vue.js", "Quasar", "TypeScript", "vue-i18n", "Vitest"],
+  },
+  {
     id: "proj-1",
     url: "https://gohoot.vercel.app/",
     image: "/screenshots/gohoot.png",
